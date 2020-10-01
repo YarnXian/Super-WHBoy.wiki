@@ -59,7 +59,7 @@
 `.图片 wrom`  
 `.图片 img` 
 # Self Starting.e 
-**This section only shows the open page section, the rest of the code please download their own project to view.**
+**This section only shows the open page section, the rest of the code please download their own project to view.**  
 `.版本 2`  
 `.子程序 _变卡_周期事件`  
 `置随机数种子 ()`  
