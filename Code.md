@@ -59,6 +59,8 @@
 `.图片 wrom`  
 `.图片 img` 
 # Self Starting.e 
+This section only shows the open page section, the rest of the code please download their own project to view.
+
 
 
 
