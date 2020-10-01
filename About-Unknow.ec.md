@@ -1,2 +1,1 @@
-![error](Super-WHBoy/error.png)  
-If this happens, click on the red circle and select your unknow.ec File, and then confirm
+If you can't open the program, please check error.png , click the red circle position and select unknow.ec , OK.
