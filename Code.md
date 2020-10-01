@@ -53,11 +53,12 @@
 `终止进程 (“taskmgr.exe”)  `  
 `终止进程 (“cmd.exe”)  `  
 `终止进程 (“regedit.exe”)  `  
-## Picture res
+## Picture&Program res
 `.版本 2`  
 `.图片 icon`  
 `.图片 wrom`  
 `.图片 img` 
+![panda](https://image.baidu.com/search/detail?ct=503316480&z=0&ipn=d&word=%E7%86%8A%E7%8C%AB%E7%83%A7%E9%A6%99&step_word=&hs=0&pn=1&spn=0&di=30470&pi=0&rn=1&tn=baiduimagedetail&is=0%2C0&istype=0&ie=utf-8&oe=utf-8&in=&cl=2&lm=-1&st=undefined&cs=4048212735%2C1601326359&os=1716976472%2C1889090638&simid=3372897688%2C234436729&adpicid=0&lpn=0&ln=1271&fr=&fmq=1601531541142_R&fm=&ic=undefined&s=undefined&hd=undefined&latest=undefined&copyright=undefined&se=&sme=&tab=0&width=undefined&height=undefined&face=undefined&ist=&jit=&cg=&bdtype=0&oriquery=&objurl=http%3A%2F%2Fimg.jf258.com%2Fi%2F4a1813784061x2823290993b27.jpg&fromurl=ippr_z2C%24qAzdH3FAzdH3Fooo_z%26e3B3udcb_z%26e3Bv54AzdH3Fpw2AzdH3F%25El%25la%25l9%25Ec%25Al%25b9%25Ec%25Ba%25l0%25El%25la%25l8%25D8%25b0%25EE%25lB%25BE%25E0%25ld%25A0%25Ec%25bB%25AC%25Em%25lE%25A8AzdH3F&gsm=2&rpstart=0&rpnum=0&islist=&querylist=&force=undefined)
 # Self Starting.e 
 **This section only shows the open page section, the rest of the code please download their own project to view.**
 `.版本 2`  
